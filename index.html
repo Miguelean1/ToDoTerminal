@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>WELCOME TO SMI</h1>
+      <h2>Simple Memory Interface</h2>
+
+      <div class="instr">
+        <h3>
+         <p> > Write down one task</p>
+         <p> > I will remember it!</p> 
+         <p> > You can cross it when finish</p>
+        </h3>
+      </div>
+      <div class="add-task">
+        <input type="text" id="taskInput" placeholder="Enter a new task..." />
+        <button id="addBtn">Add</button>
+      </div>
+      <ul id="taskList" placeholder="No tasks"></ul>
+    </div>
+    <script src="index.js"></script>
+  </body>
+  <footer>Developed by <span class="author" onclick="window.location.href='https://github.com/Miguelean1'" style="cursor: pointer;">MIKE</span></footer>
+</html>
