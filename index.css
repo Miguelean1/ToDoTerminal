@@ -201,3 +201,85 @@ footer {
   80% { transform: translateX(2px); }
   100% { transform: translateX(0px); }
 }
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  h1 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+  }
+
+  h2 {
+    font-size: 1.4em;
+    margin-bottom: 20px;
+  }
+
+  .instr {
+    max-width: 90%;
+    margin: 0 auto 20px auto;
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .add-task {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  #taskInput {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  #addBtn {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .task-title {
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .task-buttons {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .btn-complete,
+  .btn-delete {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  footer {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    margin-top: 40px;
+    width: calc(100% - 30px);
+    padding: 15px;
+  }
+
+  .author {
+    font-size: large;
+  }
+}
